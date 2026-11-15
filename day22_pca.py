@@ -72,7 +72,7 @@ def main():
     # So sánh các số chiều bằng Cross-validation
     results = []
 
-    for n_components in [2, 10, 20, 40]:
+    for n_components in [2, 5, 10, 20, 30, 40]:
         model = build_model(n_components)
 
         scores = cross_val_score(
